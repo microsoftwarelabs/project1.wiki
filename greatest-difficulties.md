@@ -1,0 +1,2 @@
+As maiores dificuldades do projeto e fazer um script de saiba onde esta, existe a necessidade de um script que saiba o nome do arquivo onde está sendo executado e aplicativo onde esta sendo usado ou site onde esta sendo usado, até o momento não temos esperança de conseguir fazer este script. The biggest difficulties of the project and make a script of know where it is, there is a need for a script that knows the name of the file where it is being executed and application where it is used or site where it is being used, so far we have no hope of confer script make this.
+
